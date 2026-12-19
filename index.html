@@ -1,3 +1,11 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sia Mam | Special Community</title>
+
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -16,33 +24,6 @@ src="https://www.facebook.com/tr?id=1488004876799779&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 
-
-<!DOCTYPE html>
-<html lang="hi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sia Mam | Learning Community</title>
-
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2035910107087401');
-fbq('track', 'PageView');
-</script>
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2035910107087401&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Meta Pixel Code -->
-
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
@@ -50,14 +31,6 @@ src="https://www.facebook.com/tr?id=2035910107087401&ev=PageView&noscript=1"/>
     margin:0;
     padding:0;
     box-sizing:border-box;
-}
-
-:root{
-    --pink:#ff75aa;
-    --rose:#f43f83;
-    --light:#ffe4ef;
-    --purple:#b28aff;
-    --white:#fff;
 }
 
 body{
@@ -73,7 +46,6 @@ body{
     position:relative;
 }
 
-/* Background */
 body:before,
 body:after{
     content:"";
@@ -134,14 +106,14 @@ body:after{
     font-weight:700;
 }
 
-/* Card */
+/* Main Card */
 .card{
     position:relative;
     overflow:hidden;
     text-align:center;
     padding:32px 23px 25px;
     border-radius:30px;
-    background:rgba(255,255,255,.94);
+    background:rgba(255,255,255,.96);
     border:1px solid #ffd3e3;
     box-shadow:
         0 20px 60px rgba(204,75,130,.13),
@@ -162,7 +134,6 @@ body:after{
     pointer-events:none;
 }
 
-/* Decorative sparkle */
 .sparkle{
     position:absolute;
     color:#f58bb7;
@@ -170,20 +141,9 @@ body:after{
     opacity:.7;
 }
 
-.sparkle.one{
-    top:25px;
-    left:22px;
-}
-
-.sparkle.two{
-    top:95px;
-    right:22px;
-}
-
-.sparkle.three{
-    bottom:120px;
-    left:18px;
-}
+.sparkle.one{top:25px;left:22px;}
+.sparkle.two{top:95px;right:22px;}
+.sparkle.three{bottom:120px;left:18px;}
 
 /* Profile */
 .profile{
@@ -248,7 +208,6 @@ h1{
     font-family:'DM Sans','Noto Sans Devanagari',sans-serif;
     font-size:35px;
     font-weight:800;
-    letter-spacing:.3px;
     background:linear-gradient(90deg,#e34d91,#bd69c9,#e34d91);
     -webkit-background-clip:text;
     -webkit-text-fill-color:transparent;
@@ -258,9 +217,38 @@ h1{
     color:#957286;
     font-size:13px;
     line-height:2;
-    margin:10px 0 22px;
+    margin:10px 0 19px;
 }
 
+/* CTA TOP */
+.join-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    width:100%;
+    padding:17px 12px;
+    border-radius:16px;
+    background:linear-gradient(100deg,#f04d91,#d85bb6,#b67be8);
+    color:white;
+    font-size:14px;
+    font-weight:800;
+    text-decoration:none;
+    box-shadow:0 9px 25px rgba(221,73,143,.25);
+    transition:.3s;
+    margin-bottom:23px;
+}
+
+.join-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 30px rgba(221,73,143,.35);
+}
+
+.join-btn span{
+    font-size:19px;
+}
+
+/* Divider */
 .line{
     width:65px;
     height:3px;
@@ -274,7 +262,7 @@ h1{
     display:grid;
     gap:12px;
     text-align:left;
-    margin-bottom:23px;
+    margin-bottom:20px;
 }
 
 .feature{
@@ -325,7 +313,6 @@ h1{
     background:#fff2f7;
     border:1px solid #ffd4e5;
     border-radius:16px;
-    margin-bottom:17px;
 }
 
 .timer-text{
@@ -351,39 +338,12 @@ h1{
     height:100%;
     background:linear-gradient(90deg,#ff79ad,#bd80e9);
     transform-origin:left;
-    animation:countdown 6s linear forwards;
+    animation:countdown 7s linear forwards;
 }
 
 @keyframes countdown{
     from{transform:scaleX(1)}
     to{transform:scaleX(0)}
-}
-
-/* CTA */
-.join-btn{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:10px;
-    width:100%;
-    padding:17px 12px;
-    border-radius:16px;
-    background:linear-gradient(100deg,#f04d91,#d85bb6,#b67be8);
-    color:white;
-    font-size:14px;
-    font-weight:800;
-    text-decoration:none;
-    box-shadow:0 9px 25px rgba(221,73,143,.25);
-    transition:.3s;
-}
-
-.join-btn:hover{
-    transform:translateY(-3px);
-    box-shadow:0 12px 30px rgba(221,73,143,.35);
-}
-
-.join-btn span{
-    font-size:19px;
 }
 
 .stop-btn{
@@ -450,6 +410,16 @@ h1{
             हमारे विशेष समुदाय से जुड़ें।
         </p>
 
+        <!-- CTA BUTTON AT TOP -->
+        <a class="join-btn"
+           href="https://t.me/+vU8PCKi50n85YTM1"
+           target="_blank"
+           rel="noopener noreferrer">
+            <span>✈</span>
+            टेलीग्राम समुदाय से जुड़ें
+            <span>→</span>
+        </a>
+
         <div class="line"></div>
 
         <div class="features">
@@ -480,10 +450,12 @@ h1{
 
         </div>
 
+        <!-- AUTO REDIRECT TIMER -->
         <div class="timer" id="timerBox">
+
             <div class="timer-text" id="timerText">
                 टेलीग्राम समुदाय खुलने में
-                <strong>6 सेकंड</strong> शेष...
+                <strong>7 सेकंड</strong> शेष...
             </div>
 
             <div class="progress">
@@ -493,16 +465,8 @@ h1{
             <button class="stop-btn" id="stopBtn">
                 स्वचालित रीडायरेक्ट रोकें
             </button>
-        </div>
 
-        <a class="join-btn"
-           href="https://t.me/+vU8PCKi50n85YTM1"
-           target="_blank"
-           rel="noopener noreferrer">
-            <span>✈</span>
-            टेलीग्राम समुदाय से जुड़ें
-            <span>→</span>
-        </a>
+        </div>
 
     </main>
 
@@ -518,7 +482,7 @@ h1{
 
     const url = "https://t.me/+vU8PCKi50n85YTM1";
 
-    let seconds = 6;
+    let seconds = 7;
     let stopped = false;
 
     const timerText = document.getElementById("timerText");
@@ -549,13 +513,12 @@ h1{
     stopBtn.addEventListener("click",function(){
 
         stopped = true;
-
         clearInterval(timer);
 
         progressBar.style.animationPlayState = "paused";
 
         timerBox.innerHTML =
-        "स्वचालित रीडायरेक्ट रोक दिया गया है। नीचे दिए गए बटन से जुड़ें।";
+        "स्वचालित रीडायरेक्ट रोक दिया गया है। ऊपर दिए गए बटन से जुड़ें।";
 
     });
 
